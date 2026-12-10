@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2090-k-radius-subarray-averages) |
 | [2256-minimum-average-difference](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [2305-fair-distribution-of-cookies](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2305-fair-distribution-of-cookies) |
 | [2418-sort-the-people](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2418-sort-the-people) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2444-count-subarrays-with-fixed-bounds) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/0997-find-the-town-judge) |
 | [1048-longest-string-chain](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/1048-longest-string-chain) |
+| [2295-replace-elements-in-an-array](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2418-sort-the-people) |
 | [3663-find-the-least-frequent-digit](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/3663-find-the-least-frequent-digit) |
 ## Two Pointers
@@ -586,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0844-backspace-string-compare](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/0844-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2073-time-needed-to-buy-tickets) |
+| [2295-replace-elements-in-an-array](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nirajbhayera4/Leetcode-submission/tree/master/3561-resulting-string-after-adjacent-removals) |
